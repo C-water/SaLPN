@@ -6,6 +6,8 @@
 ## Dataset & Preparation
 Download [University-1652](https://github.com/layumi/University1652-Baseline) upon request. You may use the request [template](https://github.com/layumi/University1652-Baseline/blob/master/Request.md).
 
+Generate derivative test sets: Long set or Short set:
+
 
 ## Evaluation University-1652
 ```
