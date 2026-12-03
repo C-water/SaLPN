@@ -4,14 +4,19 @@
 
 
 ## Dataset & Preparation
-Download [University-1652](https://github.com/layumi/University1652-Baseline) upon request. You may use the request [template](https://github.com/layumi/University1652-Baseline/blob/master/Request.md).
+1. Download [University-1652](https://github.com/layumi/University1652-Baseline) upon request. You may use the request [template](https://github.com/layumi/University1652-Baseline/blob/master/Request.md).
 
-Generate derivative test set:
-1.Download based test set: Long, Middle, Short
+2. Generate derivative test set:
+
+2.1 Download based test set: Long, Middle, Short
+
 Baidu Netdisk:(通过网盘分享的文件：Testset_multiheight.zip 链接: https://pan.baidu.com/s/1h5eR6km3dqYkNgEObwlNpw?pwd=puqa 提取码: puqa)
-2.Generate more test set: Long_25,Long_50,Long_75,Long_100,Long_150, Short_25,Short_50,Short_75,Short_100,Short_150
+
+2.2 Generate more test set: Long_25,Long_50,Long_75,Long_100,Long_150, Short_25,Short_50,Short_75,Short_100,Short_150
+
 run Long_Short_plus.py
-tips: Please carefully review the code comments and select different image processing codes.
+
+(tips: Please carefully review the code comments and select different image processing codes.)
 
 ## Evaluation University-1652
 ```
